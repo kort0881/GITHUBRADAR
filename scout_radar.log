@@ -40866,3 +40866,28 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 2026-11-25 21:05:47,840 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: Skyuzii/BypassTlsFingerprint
 2026-11-25 21:05:47,998 [INFO] Опубликована новинка: Skyuzii/BypassTlsFingerprint
 2026-11-25 21:05:50,252 [INFO] Завершено. Всего опубликовано: 4
+2026-11-28 19:34:13,422 [INFO] Проверка ключевых проектов на новые релизы...
+2026-11-28 19:34:16,540 [INFO] Опубликован релиз: SagerNet/sing-box v1.15.0-alpha.15
+2026-11-28 19:34:20,549 [INFO] Опубликован релиз: 2dust/v2rayN 8.0.2
+2026-11-28 19:34:22,998 [INFO] Опубликован релиз: 2dust/v2rayNG 2.4.3
+2026-11-28 19:34:25,331 [INFO] Поиск свежих репозиториев...
+2026-11-28 19:34:36,813 [INFO] Найдено 7 потенциальных проектов.
+2026-11-28 19:34:38,632 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 19:34:38,637 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: msasanmh/DNSveil
+2026-11-28 19:34:39,043 [INFO] Опубликована новинка: msasanmh/DNSveil
+2026-11-28 19:34:42,048 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 19:34:42,049 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: CIAUB/C-Tunnel
+2026-11-28 19:34:42,323 [INFO] Опубликована новинка: CIAUB/C-Tunnel
+2026-11-28 19:34:45,511 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 19:34:45,512 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: Begzar/BegzarApp
+2026-11-28 19:34:45,676 [INFO] Опубликована новинка: Begzar/BegzarApp
+2026-11-28 19:34:48,655 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 19:34:48,656 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: AlexisHW/amneziawg-web-ui
+2026-11-28 19:34:48,838 [INFO] Опубликована новинка: AlexisHW/amneziawg-web-ui
+2026-11-28 19:34:52,064 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 19:34:52,065 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: DimiDr0l/telegram-proxy-collector
+2026-11-28 19:34:52,312 [INFO] Опубликована новинка: DimiDr0l/telegram-proxy-collector
+2026-11-28 19:34:55,568 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 19:34:55,569 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: scp-oss/tproxy-web
+2026-11-28 19:34:55,725 [INFO] Опубликована новинка: scp-oss/tproxy-web
+2026-11-28 19:34:57,978 [INFO] Завершено. Всего опубликовано: 9
