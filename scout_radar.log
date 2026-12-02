@@ -40891,3 +40891,29 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 2026-11-28 19:34:55,569 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: scp-oss/tproxy-web
 2026-11-28 19:34:55,725 [INFO] Опубликована новинка: scp-oss/tproxy-web
 2026-11-28 19:34:57,978 [INFO] Завершено. Всего опубликовано: 9
+2026-12-02 10:09:46,069 [INFO] Проверка ключевых проектов на новые релизы...
+2026-12-02 10:09:51,945 [INFO] Опубликован релиз: SagerNet/sing-box v1.15.0-alpha.16
+2026-12-02 10:09:56,746 [INFO] Опубликован релиз: 2dust/v2rayNG 2.4.4
+2026-12-02 10:09:59,113 [INFO] Поиск свежих репозиториев...
+2026-12-02 10:10:12,825 [INFO] Найдено 8 потенциальных проектов.
+2026-12-02 10:10:14,053 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:10:14,061 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: Storik4pro/goodbyeDPI-UI
+2026-12-02 10:10:14,405 [INFO] Опубликована новинка: Storik4pro/goodbyeDPI-UI
+2026-12-02 10:10:17,520 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:10:17,521 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: saintaddyy/discord-tunnel
+2026-12-02 10:10:17,690 [INFO] Опубликована новинка: saintaddyy/discord-tunnel
+2026-12-02 10:10:20,807 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:10:20,808 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: aviamastersgh/vpn-free-russia
+2026-12-02 10:10:20,978 [INFO] Опубликована новинка: aviamastersgh/vpn-free-russia
+2026-12-02 10:10:24,644 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:10:24,645 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: NOXCIS/Wiregate
+2026-12-02 10:10:24,818 [INFO] Опубликована новинка: NOXCIS/Wiregate
+2026-12-02 10:10:27,701 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:10:27,702 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: Lemonochka/keqdroid
+2026-12-02 10:10:27,874 [INFO] Опубликована новинка: Lemonochka/keqdroid
+2026-12-02 10:10:31,484 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:10:31,485 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: 0xNyk/hermes-cf-bypass
+2026-12-02 10:10:31,678 [INFO] Опубликована новинка: 0xNyk/hermes-cf-bypass
+2026-12-02 10:10:35,863 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 10:10:35,864 [INFO] ИИ отклонил: M-uzamilAli/Virtual-Private-Network-App
+2026-12-02 10:10:36,116 [INFO] Завершено. Всего опубликовано: 8
