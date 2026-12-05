@@ -4,17 +4,17 @@
     "bol-van/zapret2": "v1.0.8",
     "ValdikSS/GoodbyeDPI": "0.2.3rc3",
     "hufrea/byedpi": "v0.17.3",
-    "xvzc/SpoofDPI": "v1.6.0",
+    "xvzc/SpoofDPI": "v1.7.0",
     "amnezia-vpn/amnezia-client": "5.1.1.10",
     "XTLS/Xray-core": "v26.11.9",
     "SagerNet/sing-box": "v1.15.0-alpha.16",
     "apernet/hysteria": "app/v2.14.0",
     "Gozargah/Marzban": "v0.8.4",
     "MHSanaei/3x-ui": "dev-latest",
-    "hiddify/hiddify-next": "v5.9.15",
+    "hiddify/hiddify-next": "draft",
     "MatsuriDayo/nekoray": "4.0.1",
-    "2dust/v2rayN": "8.0.2",
-    "2dust/v2rayNG": "2.4.4",
+    "2dust/v2rayN": "8.0.3",
+    "2dust/v2rayNG": "2.4.5",
     "MetaCubeX/mihomo": "Prerelease-Alpha"
   },
   "posted_repos": {
@@ -263,8 +263,15 @@
     "NOXCIS/Wiregate": "2026-12-02T10:10:24.818646+00:00",
     "Lemonochka/keqdroid": "2026-12-02T10:10:27.874136+00:00",
     "0xNyk/hermes-cf-bypass": "2026-12-02T10:10:31.678814+00:00",
-    "M-uzamilAli/Virtual-Private-Network-App": "skipped_ai"
+    "M-uzamilAli/Virtual-Private-Network-App": "skipped_ai",
+    "yonggekkk/Cloudflare-vless-trojan": "2026-12-05T19:54:49.647655+00:00",
+    "r-slashslash/AWG-Router": "2026-12-05T19:54:52.967295+00:00",
+    "cbeuw/Cloak": "2026-12-05T19:54:56.206516+00:00",
+    "ASCTeam-prog/DPI-ghostnet": "2026-12-05T19:54:59.612124+00:00",
+    "VictorViapiana/pncp-api-scraper": "skipped_ai",
+    "pjrpjr/verify-anytruth": "skipped_blacklist",
+    "pwn-all/lds-capture": "skipped_blacklist"
   },
   "repos_seen": {},
-  "last_run": "2026-12-02T10:10:35.864808+00:00"
+  "last_run": "2026-12-05T19:55:03.006020+00:00"
 }

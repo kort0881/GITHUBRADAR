@@ -40917,3 +40917,25 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 2026-12-02 10:10:35,863 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
 2026-12-02 10:10:35,864 [INFO] ИИ отклонил: M-uzamilAli/Virtual-Private-Network-App
 2026-12-02 10:10:36,116 [INFO] Завершено. Всего опубликовано: 8
+2026-12-05 19:54:21,848 [INFO] Проверка ключевых проектов на новые релизы...
+2026-12-05 19:54:23,879 [INFO] Опубликован релиз: xvzc/SpoofDPI v1.7.0
+2026-12-05 19:54:28,668 [INFO] Опубликован релиз: hiddify/hiddify-next draft
+2026-12-05 19:54:31,437 [INFO] Опубликован релиз: 2dust/v2rayN 8.0.3
+2026-12-05 19:54:33,911 [INFO] Опубликован релиз: 2dust/v2rayNG 2.4.5
+2026-12-05 19:54:36,253 [INFO] Поиск свежих репозиториев...
+2026-12-05 19:54:47,721 [INFO] Найдено 8 потенциальных проектов.
+2026-12-05 19:54:49,130 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-05 19:54:49,138 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: yonggekkk/Cloudflare-vless-trojan
+2026-12-05 19:54:49,647 [INFO] Опубликована новинка: yonggekkk/Cloudflare-vless-trojan
+2026-12-05 19:54:52,628 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-05 19:54:52,629 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: r-slashslash/AWG-Router
+2026-12-05 19:54:52,967 [INFO] Опубликована новинка: r-slashslash/AWG-Router
+2026-12-05 19:54:55,983 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-05 19:54:55,984 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: cbeuw/Cloak
+2026-12-05 19:54:56,206 [INFO] Опубликована новинка: cbeuw/Cloak
+2026-12-05 19:54:59,375 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-05 19:54:59,376 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: ASCTeam-prog/DPI-ghostnet
+2026-12-05 19:54:59,612 [INFO] Опубликована новинка: ASCTeam-prog/DPI-ghostnet
+2026-12-05 19:55:03,004 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-05 19:55:03,005 [INFO] ИИ отклонил: VictorViapiana/pncp-api-scraper
+2026-12-05 19:55:03,257 [INFO] Завершено. Всего опубликовано: 8
