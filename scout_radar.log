@@ -40939,3 +40939,17 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 2026-12-05 19:55:03,004 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
 2026-12-05 19:55:03,005 [INFO] ИИ отклонил: VictorViapiana/pncp-api-scraper
 2026-12-05 19:55:03,257 [INFO] Завершено. Всего опубликовано: 8
+2026-12-08 23:08:35,908 [INFO] Проверка ключевых проектов на новые релизы...
+2026-12-08 23:08:37,985 [INFO] Опубликован релиз: xvzc/SpoofDPI v1.8.1
+2026-12-08 23:08:41,502 [INFO] Опубликован релиз: SagerNet/sing-box v1.15.0-alpha.17
+2026-12-08 23:08:45,297 [INFO] Опубликован релиз: hiddify/hiddify-next v6.0.0
+2026-12-08 23:08:48,599 [INFO] Поиск свежих репозиториев...
+2026-12-08 23:09:00,642 [INFO] Найдено 5 потенциальных проектов.
+2026-12-08 23:09:01,575 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-08 23:09:01,583 [INFO] ИИ отклонил: Vinay-Umrethe/heretic
+2026-12-08 23:09:03,025 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-08 23:09:03,026 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: Tunmiseoni/agentrouter-opencode-proxy
+2026-12-08 23:09:03,369 [INFO] Опубликована новинка: Tunmiseoni/agentrouter-opencode-proxy
+2026-12-08 23:09:06,352 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-08 23:09:06,353 [INFO] ИИ отклонил: AtharvShyleshDave/Advanced_ARVComm
+2026-12-08 23:09:06,605 [INFO] Завершено. Всего опубликовано: 4
