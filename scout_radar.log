@@ -40953,3 +40953,12 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 2026-12-08 23:09:06,352 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
 2026-12-08 23:09:06,353 [INFO] ИИ отклонил: AtharvShyleshDave/Advanced_ARVComm
 2026-12-08 23:09:06,605 [INFO] Завершено. Всего опубликовано: 4
+2026-12-12 05:10:06,262 [INFO] Проверка ключевых проектов на новые релизы...
+2026-12-12 05:10:09,123 [INFO] Опубликован релиз: SagerNet/sing-box v1.15.0-alpha.18
+2026-12-12 05:10:13,113 [INFO] Опубликован релиз: 2dust/v2rayN 8.0.4
+2026-12-12 05:10:15,627 [INFO] Поиск свежих репозиториев...
+2026-12-12 05:10:26,424 [INFO] Найдено 1 потенциальных проектов.
+2026-12-12 05:10:27,771 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 05:10:27,777 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: dalroot/antigravity-cleaner
+2026-12-12 05:10:27,958 [INFO] Опубликована новинка: dalroot/antigravity-cleaner
+2026-12-12 05:10:30,212 [INFO] Завершено. Всего опубликовано: 3
