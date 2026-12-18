@@ -40981,3 +40981,29 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 2026-12-15 09:31:54,331 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
 2026-12-15 09:31:54,332 [INFO] ИИ отклонил: Jasonmoshiri/ai-preflight
 2026-12-15 09:31:54,584 [INFO] Завершено. Всего опубликовано: 7
+2026-12-18 17:24:59,770 [INFO] Проверка ключевых проектов на новые релизы...
+2026-12-18 17:25:03,540 [INFO] Опубликован релиз: SagerNet/sing-box v1.15.0-beta.2
+2026-12-18 17:25:06,246 [INFO] Опубликован релиз: apernet/hysteria app/v2.14.1
+2026-12-18 17:25:09,528 [INFO] Опубликован релиз: hiddify/hiddify-next draft
+2026-12-18 17:25:12,332 [INFO] Опубликован релиз: 2dust/v2rayN 8.0.6
+2026-12-18 17:25:14,847 [INFO] Опубликован релиз: 2dust/v2rayNG 2.4.7
+2026-12-18 17:25:17,176 [INFO] Поиск свежих репозиториев...
+2026-12-18 17:25:30,110 [INFO] Найдено 6 потенциальных проектов.
+2026-12-18 17:25:31,604 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-18 17:25:31,609 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: MagilaWEB/unblock-youtube-discord
+2026-12-18 17:25:32,069 [INFO] Опубликована новинка: MagilaWEB/unblock-youtube-discord
+2026-12-18 17:25:35,112 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-18 17:25:35,113 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: mqclass/zapret2-gui
+2026-12-18 17:25:35,317 [INFO] Опубликована новинка: mqclass/zapret2-gui
+2026-12-18 17:25:38,315 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-18 17:25:38,316 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: lm705/vair
+2026-12-18 17:25:38,521 [INFO] Опубликована новинка: lm705/vair
+2026-12-18 17:25:41,482 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-18 17:25:41,483 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: vaxilu/x-ui
+2026-12-18 17:25:41,709 [INFO] Опубликована новинка: vaxilu/x-ui
+2026-12-18 17:25:44,730 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-18 17:25:44,731 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: CMToolbox/WARP.yaml
+2026-12-18 17:25:44,943 [INFO] Опубликована новинка: CMToolbox/WARP.yaml
+2026-12-18 17:25:47,871 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-18 17:25:47,872 [INFO] ИИ отклонил: mtproto-lab/mtproto-guide-ru
+2026-12-18 17:25:48,123 [INFO] Завершено. Всего опубликовано: 10

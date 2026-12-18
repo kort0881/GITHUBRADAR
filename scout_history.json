@@ -7,14 +7,14 @@
     "xvzc/SpoofDPI": "v1.8.2",
     "amnezia-vpn/amnezia-client": "5.1.1.10",
     "XTLS/Xray-core": "v26.11.9",
-    "SagerNet/sing-box": "v1.15.0-beta.1",
-    "apernet/hysteria": "app/v2.14.0",
+    "SagerNet/sing-box": "v1.15.0-beta.2",
+    "apernet/hysteria": "app/v2.14.1",
     "Gozargah/Marzban": "v0.8.4",
     "MHSanaei/3x-ui": "dev-latest",
-    "hiddify/hiddify-next": "v6.0.0",
+    "hiddify/hiddify-next": "draft",
     "MatsuriDayo/nekoray": "4.0.1",
-    "2dust/v2rayN": "8.0.5",
-    "2dust/v2rayNG": "2.4.6",
+    "2dust/v2rayN": "8.0.6",
+    "2dust/v2rayNG": "2.4.7",
     "MetaCubeX/mihomo": "Prerelease-Alpha"
   },
   "posted_repos": {
@@ -280,8 +280,14 @@
     "FershAni/ByeByeDPI-Plus": "2026-12-15T09:31:44.253779+00:00",
     "Own716/OwnBoxForAndroid": "2026-12-15T09:31:47.933304+00:00",
     "NekoPitar/TgCallTunnel": "2026-12-15T09:31:51.173311+00:00",
-    "Jasonmoshiri/ai-preflight": "skipped_ai"
+    "Jasonmoshiri/ai-preflight": "skipped_ai",
+    "MagilaWEB/unblock-youtube-discord": "2026-12-18T17:25:32.069407+00:00",
+    "mqclass/zapret2-gui": "2026-12-18T17:25:35.317797+00:00",
+    "lm705/vair": "2026-12-18T17:25:38.521213+00:00",
+    "vaxilu/x-ui": "2026-12-18T17:25:41.709396+00:00",
+    "CMToolbox/WARP.yaml": "2026-12-18T17:25:44.943856+00:00",
+    "mtproto-lab/mtproto-guide-ru": "skipped_ai"
   },
   "repos_seen": {},
-  "last_run": "2026-12-15T09:31:54.333179+00:00"
+  "last_run": "2026-12-18T17:25:47.872807+00:00"
 }
