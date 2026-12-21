@@ -7,11 +7,11 @@
     "xvzc/SpoofDPI": "v1.8.2",
     "amnezia-vpn/amnezia-client": "5.1.1.10",
     "XTLS/Xray-core": "v26.11.9",
-    "SagerNet/sing-box": "v1.15.0-beta.2",
+    "SagerNet/sing-box": "v1.15.0-beta.4",
     "apernet/hysteria": "app/v2.14.1",
     "Gozargah/Marzban": "v0.8.4",
     "MHSanaei/3x-ui": "dev-latest",
-    "hiddify/hiddify-next": "draft",
+    "hiddify/hiddify-next": "v6.1.1",
     "MatsuriDayo/nekoray": "4.0.1",
     "2dust/v2rayN": "8.0.6",
     "2dust/v2rayNG": "2.4.7",
@@ -286,8 +286,18 @@
     "lm705/vair": "2026-12-18T17:25:38.521213+00:00",
     "vaxilu/x-ui": "2026-12-18T17:25:41.709396+00:00",
     "CMToolbox/WARP.yaml": "2026-12-18T17:25:44.943856+00:00",
-    "mtproto-lab/mtproto-guide-ru": "skipped_ai"
+    "mtproto-lab/mtproto-guide-ru": "skipped_ai",
+    "MirrlyDev/Mirrly-TG-Proxy": "2026-12-21T20:49:59.235143+00:00",
+    "FershAni/VelaMirel": "2026-12-21T20:50:02.474378+00:00",
+    "bujiwa/vpn": "skipped_ai",
+    "bepass-org/oblivion-desktop": "2026-12-21T20:50:06.742637+00:00",
+    "amnezia-vpn/amneziawg-android": "2026-12-21T20:50:09.871266+00:00",
+    "xexoxexo/DSA-hybrid-TLS-simulator": "skipped_ai",
+    "xxepbf/cisco-packet-tracer-labs": "skipped_ai",
+    "mtproto-lab/mtproto-proxy-checker": "2026-12-21T20:50:26.432838+00:00",
+    "heyzcx/mtu-calc": "2026-12-21T20:50:32.998348+00:00",
+    "fatihsoysalcom/mtproto-proxy-handshake-simulation": "2026-12-21T20:50:38.367209+00:00"
   },
   "repos_seen": {},
-  "last_run": "2026-12-18T17:25:47.872807+00:00"
+  "last_run": "2026-12-21T20:50:40.370038+00:00"
 }

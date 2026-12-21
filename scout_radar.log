@@ -41007,3 +41007,44 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 2026-12-18 17:25:47,871 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
 2026-12-18 17:25:47,872 [INFO] ИИ отклонил: mtproto-lab/mtproto-guide-ru
 2026-12-18 17:25:48,123 [INFO] Завершено. Всего опубликовано: 10
+2026-12-21 20:49:34,832 [INFO] Проверка ключевых проектов на новые релизы...
+2026-12-21 20:49:38,456 [INFO] Опубликован релиз: SagerNet/sing-box v1.15.0-beta.4
+2026-12-21 20:49:42,389 [INFO] Опубликован релиз: hiddify/hiddify-next v6.1.1
+2026-12-21 20:49:45,689 [INFO] Поиск свежих репозиториев...
+2026-12-21 20:49:57,581 [INFO] Найдено 10 потенциальных проектов.
+2026-12-21 20:49:58,613 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 20:49:58,619 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: MirrlyDev/Mirrly-TG-Proxy
+2026-12-21 20:49:59,235 [INFO] Опубликована новинка: MirrlyDev/Mirrly-TG-Proxy
+2026-12-21 20:50:02,267 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 20:50:02,268 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: FershAni/VelaMirel
+2026-12-21 20:50:02,474 [INFO] Опубликована новинка: FershAni/VelaMirel
+2026-12-21 20:50:05,492 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 20:50:05,493 [INFO] ИИ отклонил: bujiwa/vpn
+2026-12-21 20:50:06,518 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 20:50:06,519 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: bepass-org/oblivion-desktop
+2026-12-21 20:50:06,742 [INFO] Опубликована новинка: bepass-org/oblivion-desktop
+2026-12-21 20:50:09,662 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 20:50:09,662 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: amnezia-vpn/amneziawg-android
+2026-12-21 20:50:09,871 [INFO] Опубликована новинка: amnezia-vpn/amneziawg-android
+2026-12-21 20:50:12,770 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 20:50:12,770 [INFO] ИИ отклонил: xexoxexo/DSA-hybrid-TLS-simulator
+2026-12-21 20:50:13,703 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 20:50:13,704 [INFO] ИИ отклонил: xxepbf/cisco-packet-tracer-labs
+2026-12-21 20:50:14,344 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-21 20:50:14,345 [INFO] Retrying request to /openai/v1/chat/completions in 10.000000 seconds
+2026-12-21 20:50:24,433 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-21 20:50:24,433 [INFO] Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-12-21 20:50:25,975 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 20:50:25,976 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: mtproto-lab/mtproto-proxy-checker
+2026-12-21 20:50:26,432 [INFO] Опубликована новинка: mtproto-lab/mtproto-proxy-checker
+2026-12-21 20:50:29,061 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-21 20:50:29,062 [INFO] Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-12-21 20:50:32,761 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 20:50:32,762 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: heyzcx/mtu-calc
+2026-12-21 20:50:32,998 [INFO] Опубликована новинка: heyzcx/mtu-calc
+2026-12-21 20:50:35,553 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-21 20:50:35,553 [INFO] Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-12-21 20:50:38,156 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 20:50:38,157 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: fatihsoysalcom/mtproto-proxy-handshake-simulation
+2026-12-21 20:50:38,367 [INFO] Опубликована новинка: fatihsoysalcom/mtproto-proxy-handshake-simulation
+2026-12-21 20:50:40,621 [INFO] Завершено. Всего опубликовано: 9
