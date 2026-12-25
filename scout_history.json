@@ -6,15 +6,15 @@
     "hufrea/byedpi": "v0.17.3",
     "xvzc/SpoofDPI": "v1.8.2",
     "amnezia-vpn/amnezia-client": "5.1.1.10",
-    "XTLS/Xray-core": "v26.11.9",
-    "SagerNet/sing-box": "v1.15.0-beta.4",
+    "XTLS/Xray-core": "v26.12.22",
+    "SagerNet/sing-box": "v1.15.0-beta.6",
     "apernet/hysteria": "app/v2.14.1",
     "Gozargah/Marzban": "v0.8.4",
     "MHSanaei/3x-ui": "dev-latest",
-    "hiddify/hiddify-next": "v6.1.1",
+    "hiddify/hiddify-next": "v6.2.1",
     "MatsuriDayo/nekoray": "4.0.1",
     "2dust/v2rayN": "8.0.6",
-    "2dust/v2rayNG": "2.4.7",
+    "2dust/v2rayNG": "2.4.9",
     "MetaCubeX/mihomo": "Prerelease-Alpha"
   },
   "posted_repos": {
@@ -296,8 +296,16 @@
     "xxepbf/cisco-packet-tracer-labs": "skipped_ai",
     "mtproto-lab/mtproto-proxy-checker": "2026-12-21T20:50:26.432838+00:00",
     "heyzcx/mtu-calc": "2026-12-21T20:50:32.998348+00:00",
-    "fatihsoysalcom/mtproto-proxy-handshake-simulation": "2026-12-21T20:50:38.367209+00:00"
+    "fatihsoysalcom/mtproto-proxy-handshake-simulation": "2026-12-21T20:50:38.367209+00:00",
+    "Michi-Mochirellune/my-guides": "skipped_ai",
+    "bianhongjun38/winws-dpi-shield": "2026-12-25T18:21:38.148978+00:00",
+    "klondike0x/FluxRoute": "2026-12-25T18:21:41.588881+00:00",
+    "NiREvil/vless": "skipped_ai",
+    "Leadaxe/singbox-launcher": "2026-12-25T18:21:45.921344+00:00",
+    "Enki013/Netrix": "2026-12-25T18:21:49.093936+00:00",
+    "ashishpipaliya/tls-proxy": "2026-12-25T18:21:52.331401+00:00",
+    "mtproto-lab/fake-tls-secret-generator": "2026-12-25T18:21:55.622153+00:00"
   },
   "repos_seen": {},
-  "last_run": "2026-12-21T20:50:40.370038+00:00"
+  "last_run": "2026-12-25T18:21:57.624963+00:00"
 }

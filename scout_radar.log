@@ -41048,3 +41048,32 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 2026-12-21 20:50:38,157 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: fatihsoysalcom/mtproto-proxy-handshake-simulation
 2026-12-21 20:50:38,367 [INFO] Опубликована новинка: fatihsoysalcom/mtproto-proxy-handshake-simulation
 2026-12-21 20:50:40,621 [INFO] Завершено. Всего опубликовано: 9
+2026-12-25 18:21:11,930 [INFO] Проверка ключевых проектов на новые релизы...
+2026-12-25 18:21:15,310 [INFO] Опубликован релиз: SagerNet/sing-box v1.15.0-beta.6
+2026-12-25 18:21:19,013 [INFO] Опубликован релиз: hiddify/hiddify-next v6.2.1
+2026-12-25 18:21:22,108 [INFO] Опубликован релиз: 2dust/v2rayNG 2.4.9
+2026-12-25 18:21:24,475 [INFO] Поиск свежих репозиториев...
+2026-12-25 18:21:35,737 [INFO] Найдено 8 потенциальных проектов.
+2026-12-25 18:21:36,640 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 18:21:36,648 [INFO] ИИ отклонил: Michi-Mochirellune/my-guides
+2026-12-25 18:21:37,649 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 18:21:37,651 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: bianhongjun38/winws-dpi-shield
+2026-12-25 18:21:38,149 [INFO] Опубликована новинка: bianhongjun38/winws-dpi-shield
+2026-12-25 18:21:41,378 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 18:21:41,379 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: klondike0x/FluxRoute
+2026-12-25 18:21:41,588 [INFO] Опубликована новинка: klondike0x/FluxRoute
+2026-12-25 18:21:44,654 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 18:21:44,655 [INFO] ИИ отклонил: NiREvil/vless
+2026-12-25 18:21:45,700 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 18:21:45,701 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: Leadaxe/singbox-launcher
+2026-12-25 18:21:45,921 [INFO] Опубликована новинка: Leadaxe/singbox-launcher
+2026-12-25 18:21:48,849 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 18:21:48,850 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: Enki013/Netrix
+2026-12-25 18:21:49,093 [INFO] Опубликована новинка: Enki013/Netrix
+2026-12-25 18:21:52,096 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 18:21:52,097 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: ashishpipaliya/tls-proxy
+2026-12-25 18:21:52,331 [INFO] Опубликована новинка: ashishpipaliya/tls-proxy
+2026-12-25 18:21:55,374 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 18:21:55,375 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: mtproto-lab/fake-tls-secret-generator
+2026-12-25 18:21:55,622 [INFO] Опубликована новинка: mtproto-lab/fake-tls-secret-generator
+2026-12-25 18:21:57,876 [INFO] Завершено. Всего опубликовано: 9
