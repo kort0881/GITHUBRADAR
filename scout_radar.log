@@ -41077,3 +41077,19 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 2026-12-25 18:21:55,375 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: mtproto-lab/fake-tls-secret-generator
 2026-12-25 18:21:55,622 [INFO] Опубликована новинка: mtproto-lab/fake-tls-secret-generator
 2026-12-25 18:21:57,876 [INFO] Завершено. Всего опубликовано: 9
+2026-12-28 21:59:36,284 [INFO] Проверка ключевых проектов на новые релизы...
+2026-12-28 21:59:39,545 [INFO] Опубликован релиз: SagerNet/sing-box v1.15.0-beta.7
+2026-12-28 21:59:43,426 [INFO] Опубликован релиз: hiddify/hiddify-next v6.2.2.b2
+2026-12-28 21:59:46,758 [INFO] Поиск свежих репозиториев...
+2026-12-28 21:59:58,657 [INFO] Найдено 4 потенциальных проектов.
+2026-12-28 21:59:59,548 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 21:59:59,554 [INFO] ИИ отклонил: PiloTDredd/DreddZapret
+2026-12-28 22:00:00,972 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 22:00:00,973 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: limbopro/Profiles4limbo
+2026-12-28 22:00:01,462 [INFO] Опубликована новинка: limbopro/Profiles4limbo
+2026-12-28 22:00:04,930 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 22:00:04,931 [INFO] ИИ отклонил: SylvesterFox/nixos-server
+2026-12-28 22:00:06,115 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 22:00:06,116 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: MrKsey/qeli-ss-plugin
+2026-12-28 22:00:06,335 [INFO] Опубликована новинка: MrKsey/qeli-ss-plugin
+2026-12-28 22:00:08,588 [INFO] Завершено. Всего опубликовано: 4
