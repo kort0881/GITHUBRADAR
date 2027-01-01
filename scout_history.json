@@ -5,16 +5,16 @@
     "ValdikSS/GoodbyeDPI": "0.2.3rc3",
     "hufrea/byedpi": "v0.17.3",
     "xvzc/SpoofDPI": "v1.8.2",
-    "amnezia-vpn/amnezia-client": "5.1.1.10",
-    "XTLS/Xray-core": "v26.12.22",
-    "SagerNet/sing-box": "v1.15.0-beta.7",
+    "amnezia-vpn/amnezia-client": "5.1.2.1",
+    "XTLS/Xray-core": "v26.12.31",
+    "SagerNet/sing-box": "v1.15.0-beta.8",
     "apernet/hysteria": "app/v2.14.1",
     "Gozargah/Marzban": "v0.8.4",
     "MHSanaei/3x-ui": "dev-latest",
-    "hiddify/hiddify-next": "v6.2.2.b2",
+    "hiddify/hiddify-next": "v6.4.0",
     "MatsuriDayo/nekoray": "4.0.1",
-    "2dust/v2rayN": "8.0.6",
-    "2dust/v2rayNG": "2.4.9",
+    "2dust/v2rayN": "8.0.7",
+    "2dust/v2rayNG": "2.4.10",
     "MetaCubeX/mihomo": "Prerelease-Alpha"
   },
   "posted_repos": {
@@ -308,8 +308,12 @@
     "PiloTDredd/DreddZapret": "skipped_ai",
     "limbopro/Profiles4limbo": "2026-12-28T22:00:01.462605+00:00",
     "SylvesterFox/nixos-server": "skipped_ai",
-    "MrKsey/qeli-ss-plugin": "2026-12-28T22:00:06.335207+00:00"
+    "MrKsey/qeli-ss-plugin": "2026-12-28T22:00:06.335207+00:00",
+    "Sergeydigl3/zapret-discord-youtube-linux": "2027-01-01T19:28:54.200492+00:00",
+    "remittor/zapret-openwrt": "2027-01-01T19:28:57.718094+00:00",
+    "ywachao/ai-net-audit": "2027-01-01T19:29:01.172173+00:00",
+    "anbowork/ai-api-check": "skipped_ai"
   },
   "repos_seen": {},
-  "last_run": "2026-12-28T22:00:08.337260+00:00"
+  "last_run": "2027-01-01T19:29:03.895358+00:00"
 }

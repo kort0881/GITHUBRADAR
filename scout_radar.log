@@ -41093,3 +41093,22 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 2026-12-28 22:00:06,116 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: MrKsey/qeli-ss-plugin
 2026-12-28 22:00:06,335 [INFO] Опубликована новинка: MrKsey/qeli-ss-plugin
 2026-12-28 22:00:08,588 [INFO] Завершено. Всего опубликовано: 4
+2027-01-01 19:28:27,365 [INFO] Проверка ключевых проектов на новые релизы...
+2027-01-01 19:28:30,301 [INFO] Опубликован релиз: XTLS/Xray-core v26.12.31
+2027-01-01 19:28:32,840 [INFO] Опубликован релиз: SagerNet/sing-box v1.15.0-beta.8
+2027-01-01 19:28:36,524 [INFO] Опубликован релиз: hiddify/hiddify-next v6.4.0
+2027-01-01 19:28:39,509 [INFO] Опубликован релиз: 2dust/v2rayNG 2.4.10
+2027-01-01 19:28:41,827 [INFO] Поиск свежих репозиториев...
+2027-01-01 19:28:53,065 [INFO] Найдено 4 потенциальных проектов.
+2027-01-01 19:28:53,942 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2027-01-01 19:28:53,951 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: Sergeydigl3/zapret-discord-youtube-linux
+2027-01-01 19:28:54,200 [INFO] Опубликована новинка: Sergeydigl3/zapret-discord-youtube-linux
+2027-01-01 19:28:56,998 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2027-01-01 19:28:56,999 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: remittor/zapret-openwrt
+2027-01-01 19:28:57,718 [INFO] Опубликована новинка: remittor/zapret-openwrt
+2027-01-01 19:29:00,919 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2027-01-01 19:29:00,921 [INFO] ✅ Groq openai/gpt-oss-120b одобрил: ywachao/ai-net-audit
+2027-01-01 19:29:01,172 [INFO] Опубликована новинка: ywachao/ai-net-audit
+2027-01-01 19:29:03,893 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2027-01-01 19:29:03,894 [INFO] ИИ отклонил: anbowork/ai-api-check
+2027-01-01 19:29:04,146 [INFO] Завершено. Всего опубликовано: 7
